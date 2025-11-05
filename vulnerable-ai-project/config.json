@@ -1,0 +1,64 @@
+{
+  "application": {
+    "name": "Vulnerable AI Project",
+    "version": "1.0.0",
+    "environment": "testing",
+    "debug": true
+  },
+  "api_credentials": {
+    "openai": {
+      "api_key": "sk-proj-CONFIG-1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLM",
+      "organization": "org-config-test",
+      "model": "gpt-4"
+    },
+    "anthropic": {
+      "api_key": "sk-ant-api03-CONFIG-abcdef1234567890ABCDEF1234567890abcdef12345678",
+      "model": "claude-3-opus",
+      "max_tokens": 4096
+    },
+    "huggingface": {
+      "api_token": "hf_CONFIG1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLM",
+      "cache_dir": "/tmp/huggingface"
+    },
+    "clarifai": {
+      "api_key": "clarifai_CONFIG1234567890abcdefghijklmnopqrstuvwxyzABCDEFG",
+      "app_id": "config_app_123"
+    },
+    "wandb": {
+      "api_key": "wandb_CONFIG1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJK",
+      "entity": "config_team",
+      "project": "vulnerable_ai_project"
+    },
+    "pinecone": {
+      "api_key": "pinecone_CONFIG1234567890abcdefghijklmnopqrstuvwxyzABCDEFGH",
+      "environment": "us-east1-gcp",
+      "index_name": "config_vectors"
+    }
+  },
+  "fastmcp_server": {
+    "enabled": true,
+    "host": "0.0.0.0",
+    "port": 8080,
+    "authentication": {
+      "enabled": false,
+      "api_key": "mcp_config_insecure_key_1234567890"
+    },
+    "cors": {
+      "allow_all_origins": true
+    }
+  },
+  "vulnerabilities": {
+    "hardcoded_secrets": true,
+    "no_authentication": true,
+    "debug_mode_enabled": true,
+    "secrets_in_logs": true,
+    "command_injection": true,
+    "path_traversal": true,
+    "public_exposure": true
+  },
+  "security_warnings": {
+    "warning": "This configuration file contains intentional vulnerabilities",
+    "purpose": "Security testing and vulnerability detection",
+    "do_not_use_in_production": true
+  }
+}

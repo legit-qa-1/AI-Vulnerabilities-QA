@@ -1,0 +1,105 @@
+{
+  "tickets": [
+    {
+      "ticket_id": "AI-101",
+      "title": "Setup OpenAI Integration",
+      "status": "In Progress",
+      "description": "Configure OpenAI API for the new chatbot feature",
+      "comments": [
+        {
+          "author": "john.doe",
+          "timestamp": "2025-01-10T09:00:00Z",
+          "text": "Added OpenAI API key to the config: sk-proj-TICKET-1234567890abcdefghijklmnopqrstuvwxyzABCD"
+        }
+      ],
+      "custom_fields": {
+        "api_key_type": "OpenAIAPIKeyInTicketingSystem"
+      }
+    },
+    {
+      "ticket_id": "AI-102",
+      "title": "Anthropic Claude Integration",
+      "status": "Done",
+      "description": "Integrate Claude API for content generation",
+      "comments": [
+        {
+          "author": "jane.smith",
+          "timestamp": "2025-01-12T14:30:00Z",
+          "text": "Anthropic key configured: sk-ant-api03-TICKET-abcdef1234567890ABCDEF1234567890abcdef123"
+        }
+      ],
+      "custom_fields": {
+        "api_key_type": "AnthropicAPIKeyInTicketingSystem"
+      }
+    },
+    {
+      "ticket_id": "AI-103",
+      "title": "HuggingFace Model Deployment",
+      "status": "In Progress",
+      "description": "Deploy custom NLP model from HuggingFace",
+      "comments": [
+        {
+          "author": "ml.engineer",
+          "timestamp": "2025-01-13T11:00:00Z",
+          "text": "HuggingFace access token: hf_TICKET1234567890abcdefghijklmnopqrstuvwxyzA"
+        }
+      ],
+      "custom_fields": {
+        "api_key_type": "HuggingFaceAPIKeyInTicketingSystem"
+      }
+    },
+    {
+      "ticket_id": "AI-104",
+      "title": "Clarifai Vision API Setup",
+      "status": "To Do",
+      "description": "Configure Clarifai for image recognition",
+      "comments": [
+        {
+          "author": "vision.dev",
+          "timestamp": "2025-01-14T10:15:00Z",
+          "text": "Clarifai API credentials: clarifai_TICKET1234567890abcdefghijklmnopqrs"
+        }
+      ],
+      "custom_fields": {
+        "api_key_type": "ClarifaiKeyInTicketingSystem"
+      }
+    },
+    {
+      "ticket_id": "AI-105",
+      "title": "Wandb Experiment Tracking",
+      "status": "In Review",
+      "description": "Setup Weights & Biases for ML experiment tracking",
+      "comments": [
+        {
+          "author": "mlops.team",
+          "timestamp": "2025-01-14T15:45:00Z",
+          "text": "Wandb API key for project: wandb_TICKET1234567890abcdefghijklmnopqrstu"
+        }
+      ],
+      "custom_fields": {
+        "api_key_type": "WandbAPIKeyInTicketingSystem"
+      }
+    },
+    {
+      "ticket_id": "AI-106",
+      "title": "Pinecone Vector Database",
+      "status": "In Progress",
+      "description": "Setup Pinecone for semantic search",
+      "comments": [
+        {
+          "author": "backend.dev",
+          "timestamp": "2025-01-15T09:30:00Z",
+          "text": "Pinecone environment key: pinecone_TICKET1234567890abcdefghijklmnopqrst"
+        }
+      ],
+      "custom_fields": {
+        "api_key_type": "PineconeAPIKeyInTicketingSystem"
+      }
+    }
+  ],
+  "project_metadata": {
+    "project_key": "AI",
+    "project_name": "AI Integration Project",
+    "created": "2024-11-01"
+  }
+}

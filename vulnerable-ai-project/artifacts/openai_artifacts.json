@@ -1,0 +1,29 @@
+{
+  "artifacts": [
+    {
+      "id": "artifact_001",
+      "name": "OpenAI Configuration",
+      "type": "config",
+      "content": {
+        "api_key": "sk-proj-ARTIFACT-1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP",
+        "OpenAIAPIKeyInArtifacts": "sk-proj-ARTIFACT-OpenAI-1234567890abcdefghijklmnopqrstuvwxyz",
+        "organization": "org-testing123",
+        "model": "gpt-4"
+      }
+    },
+    {
+      "id": "artifact_002",
+      "name": "Public OpenAI Artifacts",
+      "type": "public_config",
+      "public": true,
+      "content": {
+        "api_key": "sk-proj-PUBLIC-ARTIFACT-abcdef1234567890ABCDEF1234567890abcdef1234",
+        "PublicOpenAIAPIKeyInArtifacts": "sk-proj-PUBLIC-ARTIFACT-9876543210zyxwvutsrqponmlkji"
+      }
+    }
+  ],
+  "metadata": {
+    "created": "2025-01-15",
+    "purpose": "Testing vulnerability detection"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "artifacts": [
+    {
+      "id": "artifact_003",
+      "name": "Anthropic Claude Configuration",
+      "type": "config",
+      "content": {
+        "api_key": "sk-ant-api03-ARTIFACT-1234567890abcdefghijklmnopqrstuvwxyzABCDEF",
+        "AnthropicAPIKeyInArtifacts": "sk-ant-api03-ARTIFACT-abcdef1234567890ABCDEF1234567890",
+        "model": "claude-3-opus",
+        "max_tokens": 4096
+      }
+    },
+    {
+      "id": "artifact_004",
+      "name": "Public Anthropic Configuration",
+      "type": "public_config",
+      "public": true,
+      "content": {
+        "api_key": "sk-ant-api03-PUBLIC-ARTIFACT-9876543210zyxwvutsrqponmlkjihgfed",
+        "PublicAnthropicAPIKeyInArtifacts": "sk-ant-api03-PUBLIC-ARTIFACT-ABCDEF1234567890"
+      }
+    }
+  ],
+  "metadata": {
+    "created": "2025-01-15",
+    "purpose": "Anthropic API testing"
+  }
+}

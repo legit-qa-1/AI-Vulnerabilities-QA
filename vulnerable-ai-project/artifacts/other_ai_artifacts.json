@@ -1,0 +1,78 @@
+{
+  "huggingface_artifacts": [
+    {
+      "id": "hf_artifact_001",
+      "name": "HuggingFace Model Access",
+      "content": {
+        "api_key": "hf_ARTIFACT1234567890abcdefghijklmnopqrstuvwxyz",
+        "HuggingFaceAPIKeyInArtifacts": "hf_ARTIFACT_HF_1234567890abcdefghijklmnopqrs"
+      }
+    },
+    {
+      "id": "hf_artifact_002",
+      "name": "Public HuggingFace Configuration",
+      "public": true,
+      "content": {
+        "api_key": "hf_PUBLIC_ARTIFACT1234567890abcdefghijklmno",
+        "PublicHuggingFaceAPIKeyInArtifacts": "hf_PUBLIC_ARTIFACT_9876543210zyxwvuts"
+      }
+    }
+  ],
+  "clarifai_artifacts": [
+    {
+      "id": "clarifai_artifact_001",
+      "name": "Clarifai Vision Models",
+      "content": {
+        "api_key": "clarifai_ARTIFACT1234567890abcdefghijklmnopq",
+        "ClarifaiKeyInArtifacts": "clarifai_ARTIFACT_1234567890abcdefghijk"
+      }
+    },
+    {
+      "id": "clarifai_artifact_002",
+      "name": "Public Clarifai Config",
+      "public": true,
+      "content": {
+        "api_key": "clarifai_PUBLIC_ARTIFACT1234567890abcdefgh",
+        "PublicClarifaiKeyInArtifacts": "clarifai_PUBLIC_ARTIFACT_9876543210"
+      }
+    }
+  ],
+  "wandb_artifacts": [
+    {
+      "id": "wandb_artifact_001",
+      "name": "Weights & Biases Tracking",
+      "content": {
+        "api_key": "wandb_ARTIFACT1234567890abcdefghijklmnopqrst",
+        "WandbAPIKeyInArtifacts": "wandb_ARTIFACT_1234567890abcdefghijklmno"
+      }
+    },
+    {
+      "id": "wandb_artifact_002",
+      "name": "Public Wandb Configuration",
+      "public": true,
+      "content": {
+        "api_key": "wandb_PUBLIC_ARTIFACT1234567890abcdefghijk",
+        "PublicWandbAPIKeyInArtifacts": "wandb_PUBLIC_ARTIFACT_9876543210zyx"
+      }
+    }
+  ],
+  "pinecone_artifacts": [
+    {
+      "id": "pinecone_artifact_001",
+      "name": "Pinecone Vector DB",
+      "content": {
+        "api_key": "pinecone_ARTIFACT1234567890abcdefghijklmnopqrs",
+        "PineconeAPIKeyInArtifacts": "pinecone_ARTIFACT_1234567890abcdefghijkl"
+      }
+    },
+    {
+      "id": "pinecone_artifact_002",
+      "name": "Public Pinecone Config",
+      "public": true,
+      "content": {
+        "api_key": "pinecone_PUBLIC_ARTIFACT1234567890abcdefghi",
+        "PublicPineconeAPIKeyInArtifacts": "pinecone_PUBLIC_ARTIFACT_987654321"
+      }
+    }
+  ]
+}

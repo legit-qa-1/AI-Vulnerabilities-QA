@@ -1,0 +1,39 @@
+# Team Configuration File - Shared Drive
+# WARNING: This file contains exposed API keys for testing
+
+openai_config:
+  api_key: sk-proj-SHARED-1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJ
+  organization: org-shared-testing
+  variable_name: OpenAIAPIKeyInSharedFile
+
+anthropic_config:
+  api_key: sk-ant-api03-SHARED-abcdef1234567890ABCDEF1234567890abcdef1234567
+  model: claude-3-sonnet
+  variable_name: AnthropicAPIKeyInSharedFile
+
+huggingface_config:
+  api_token: hf_SHARED1234567890abcdefghijklmnopqrstuvwxyzABCDEF
+  repo_access: true
+  variable_name: HuggingFaceAPIKeyInSharedFile
+
+clarifai_config:
+  api_key: clarifai_SHARED1234567890abcdefghijklmnopqrstuvwxy
+  app_id: shared_app_123
+  variable_name: ClarifaiKeyInSharedFile
+
+wandb_config:
+  api_key: wandb_SHARED1234567890abcdefghijklmnopqrstuvwxyzAB
+  entity: shared_team
+  project: ai_testing
+  variable_name: WandbAPIKeyInSharedFile
+
+pinecone_config:
+  api_key: pinecone_SHARED1234567890abcdefghijklmnopqrstuvwxyz
+  environment: us-west1-gcp
+  index_name: shared_vectors
+  variable_name: PineconeAPIKeyInSharedFile
+
+team_info:
+  name: AI Development Team
+  shared_since: 2024-12-01
+  access_level: team_wide

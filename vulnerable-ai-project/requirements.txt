@@ -1,0 +1,24 @@
+# Requirements for Vulnerable AI Project
+# WARNING: For testing purposes only
+
+# Core dependencies (versions intentionally outdated for vulnerability testing)
+requests==2.28.0
+flask==2.0.0
+
+# AI/ML Libraries
+openai==0.27.0
+anthropic==0.3.0
+huggingface-hub==0.14.0
+clarifai==9.1.0
+wandb==0.12.0
+pinecone-client==2.0.0
+
+# MCP Server
+fastmcp>=0.1.0
+
+# Utilities
+pyyaml==5.4.0
+python-dotenv==0.19.0
+
+# Note: These versions may contain known vulnerabilities
+# This is intentional for security testing purposes

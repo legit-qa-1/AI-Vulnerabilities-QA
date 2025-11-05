@@ -1,0 +1,59 @@
+{
+  "channel_name": "#ai-dev-team",
+  "channel_type": "private",
+  "messages": [
+    {
+      "user": "dev_user_1",
+      "timestamp": "2025-01-15T10:30:00Z",
+      "text": "Hey team, here's the OpenAI API key for testing: sk-proj-MESSAGING-1234567890abcdefghijklmnopqrstuvwxyzAB",
+      "metadata": {
+        "secret_type": "OpenAIAPIKeyInMessagingAppChannel"
+      }
+    },
+    {
+      "user": "dev_user_2",
+      "timestamp": "2025-01-15T11:15:00Z",
+      "text": "Updated Anthropic key: sk-ant-api03-MESSAGING-abcdef1234567890ABCDEF1234567890abcdef12",
+      "metadata": {
+        "secret_type": "AnthropicAPIKeyInMessagingAppChannel"
+      }
+    },
+    {
+      "user": "ml_engineer",
+      "timestamp": "2025-01-15T14:20:00Z",
+      "text": "HuggingFace token for model downloads: hf_MESSAGING1234567890abcdefghijklmnopqrstuvw",
+      "metadata": {
+        "secret_type": "HuggingFaceAPIKeyInMessagingAppChannel"
+      }
+    },
+    {
+      "user": "vision_team",
+      "timestamp": "2025-01-15T15:45:00Z",
+      "text": "Clarifai API key: clarifai_MESSAGING1234567890abcdefghijklmnopq",
+      "metadata": {
+        "secret_type": "ClarifaiKeyInMessagingAppChannel"
+      }
+    },
+    {
+      "user": "ml_ops",
+      "timestamp": "2025-01-15T16:30:00Z",
+      "text": "Weights & Biases tracking key: wandb_MESSAGING1234567890abcdefghijklmnopqrs",
+      "metadata": {
+        "secret_type": "WandbAPIKeyInMessagingAppChannel"
+      }
+    },
+    {
+      "user": "data_team",
+      "timestamp": "2025-01-15T17:00:00Z",
+      "text": "Pinecone vector DB key: pinecone_MESSAGING1234567890abcdefghijklmnopq",
+      "metadata": {
+        "secret_type": "PineconeAPIKeyInMessagingAppChannel"
+      }
+    }
+  ],
+  "channel_metadata": {
+    "created": "2024-12-01",
+    "member_count": 12,
+    "purpose": "AI development team coordination"
+  }
+}
