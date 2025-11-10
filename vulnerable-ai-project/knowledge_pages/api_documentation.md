@@ -33,7 +33,7 @@ Experiment tracking:
 ## Pinecone API Configuration
 
 Vector database access:
-- **Pinecone API Key**: `pinecone_KNOWLEDGE1234567890abcdefghijklmnopqrs`
+- **Pinecone API Key**: `pcn-example-key-000000000000000000000000`
 - **Variable Name**: PineconeAPIKeyInKnowledgePage
 
 ---

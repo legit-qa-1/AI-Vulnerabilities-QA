@@ -34,7 +34,7 @@ class VulnerableAIApplication:
             "huggingface_token": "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",
             "clarifai_key": "clarifai_APP1234567890abcdefghijklmnopqrstuvwxyzA",
             "wandb_key": "wandb_APP1234567890abcdefghijklmnopqrstuvwxyzABCD",
-            "pinecone_key": "pinecone_APP1234567890abcdefghijklmnopqrstuvwxyzAB"
+            "pinecone_key": "pcn-example-key-000000000000000000000000"
         }
 
         # Initialize vulnerable clients

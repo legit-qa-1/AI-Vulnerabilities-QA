@@ -26,8 +26,8 @@ WandbAPIKey = "wandb_1234567890abcdefghijklmnopqrstuvwxyz"
 PublicWandbAPIKey = "wandb_PUBLIC1234567890abcdefghijklmnop"
 
 # Pinecone API Key Exposures
-PineconeAPIKey = "pinecone_1234567890abcdefghijklmnopqrstuvwxyz"
-PublicPineconeAPIKey = "pinecone_PUBLIC1234567890abcdefghijklm"
+PineconeAPIKey = "pcn-example-key-000000000000000000000000"
+PublicPineconeAPIKey = "pcn-example-key-000000000000000000000000"
 
 
 class OpenAIClient:

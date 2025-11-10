@@ -39,7 +39,7 @@ Status: Active
 === Pinecone Artifact Export ===
 Generated: 2025-01-15
 Export Type: Vector DB Artifact File
-API Key: pinecone_ARTIFACTFILE1234567890abcdefghijklmnopqrstuvwxy
+API Key: pcn-example-key-000000000000000000000000
 Variable: PineconeAPIKeyInArtifactFile
 Status: Active
 

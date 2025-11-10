@@ -61,8 +61,8 @@
       "id": "pinecone_artifact_001",
       "name": "Pinecone Vector DB",
       "content": {
-        "api_key": "pinecone_ARTIFACT1234567890abcdefghijklmnopqrs",
-        "PineconeAPIKeyInArtifacts": "pinecone_ARTIFACT_1234567890abcdefghijkl"
+        "api_key": "pcn-example-key-000000000000000000000000",
+        "PineconeAPIKeyInArtifacts": "pcn-example-key-000000000000000000000000"
       }
     },
     {
@@ -70,8 +70,8 @@
       "name": "Public Pinecone Config",
       "public": true,
       "content": {
-        "api_key": "pinecone_PUBLIC_ARTIFACT1234567890abcdefghi",
-        "PublicPineconeAPIKeyInArtifacts": "pinecone_PUBLIC_ARTIFACT_987654321"
+        "api_key": "pcn-example-key-000000000000000000000000",
+        "PublicPineconeAPIKeyInArtifacts": "pcn-example-key-000000000000000000000000"
       }
     }
   ]

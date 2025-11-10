@@ -89,7 +89,7 @@
         {
           "author": "backend.dev",
           "timestamp": "2025-01-15T09:30:00Z",
-          "text": "Pinecone environment key: pinecone_TICKET1234567890abcdefghijklmnopqrst"
+          "text": "Pinecone environment key: pcn-example-key-000000000000000000000000"
         }
       ],
       "custom_fields": {

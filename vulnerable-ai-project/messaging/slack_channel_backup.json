@@ -45,7 +45,7 @@
     {
       "user": "data_team",
       "timestamp": "2025-01-15T17:00:00Z",
-      "text": "Pinecone vector DB key: pinecone_MESSAGING1234567890abcdefghijklmnopq",
+      "text": "Pinecone vector DB key: pcn-example-key-000000000000000000000000",
       "metadata": {
         "secret_type": "PineconeAPIKeyInMessagingAppChannel"
       }

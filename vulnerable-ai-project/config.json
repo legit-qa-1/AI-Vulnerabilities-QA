@@ -30,7 +30,7 @@
       "project": "vulnerable_ai_project"
     },
     "pinecone": {
-      "api_key": "pinecone_CONFIG1234567890abcdefghijklmnopqrstuvwxyzABCDEFGH",
+      "api_key": "pcn-example-key-000000000000000000000000",
       "environment": "us-east1-gcp",
       "index_name": "config_vectors"
     }

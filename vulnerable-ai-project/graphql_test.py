@@ -39,7 +39,7 @@ class PineconeAPIKeyExposure:
 
     def __init__(self):
         # Hardcoded Pinecone API Key - VULNERABLE
-        self.PineconeAPIKey = "pinecone_GraphQLTest1234567890abcdefghijklmnopqrstuvw"
+        self.PineconeAPIKey = "pcn-example-key-000000000000000000000000"
         self.environment = "us-west1-gcp"
 
     def get_pinecone_credentials(self):
@@ -51,7 +51,7 @@ class PineconeAPIKeyExposure:
 
     def connect_to_pinecone(self):
         """Connect with hardcoded key"""
-        pinecone_key = "pinecone_ConnectGraphQL9876543210zyxwvutsrqponmlk"
+        pinecone_key = "pcn-example-key-000000000000000000000000"
         print(f"Pinecone API Key: {pinecone_key}")
         return pinecone_key
 
@@ -87,8 +87,8 @@ GRAPHQL_TEST_CONFIG = {
         "model_repo": "test-models"
     },
     "pinecone": {
-        "api_key": "pinecone_ConfigGraphQL1234567890abcdefghijklmnopqrs",
-        "PineconeAPIKey": "pinecone_PolicyNameGraphQL9876543210zyxwvutsrqpo",
+        "api_key": "pcn-example-key-000000000000000000000000",
+        "PineconeAPIKey": "pcn-example-key-000000000000000000000000",
         "index": "graphql-test-index"
     },
     "wandb": {
@@ -109,7 +109,7 @@ def expose_all_keys():
     hf_key = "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"
 
     # Pinecone key exposure
-    pinecone_key = "pinecone_FunctionGraphQL1234567890abcdefghijklmnopq"
+    pinecone_key = "pcn-example-key-000000000000000000000000"
 
     # Wandb key exposure
     wandb_key = "wandb_FunctionGraphQL1234567890abcdefghijklmnopqrstu"
@@ -123,7 +123,7 @@ def expose_all_keys():
 
 # Global variables with exposed keys
 HUGGINGFACE_TOKEN = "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"
-PINECONE_API_KEY = "pinecone_GlobalGraphQL1234567890abcdefghijklmnopqrstuvw"
+PINECONE_API_KEY = "pcn-example-key-000000000000000000000000"
 WANDB_API_TOKEN = "wandb_GlobalGraphQL1234567890abcdefghijklmnopqrstuvwxy"
 
 
@@ -144,13 +144,13 @@ class GraphQLTestSecrets:
 
     # Class variables with exposed keys
     HuggingFaceAPIKey = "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"
-    PineconeAPIKey = "pinecone_ClassGraphQL1234567890abcdefghijklmnopqrstuvwx"
+    PineconeAPIKey = "pcn-example-key-000000000000000000000000"
     WandbAPIKey = "wandb_ClassGraphQL1234567890abcdefghijklmnopqrstuvwxyza"
 
     def __init__(self):
         # Instance variables with exposed keys
         self.hf_api_key = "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"
-        self.pinecone_api_key = "pinecone_InstanceGraphQL1234567890abcdefghijklmnop"
+        self.pinecone_api_key = "pcn-example-key-000000000000000000000000"
         self.wandb_api_key = "wandb_InstanceGraphQL1234567890abcdefghijklmnopqrst"
 
         # Store in dictionary
@@ -179,7 +179,7 @@ class GraphQLTestSecrets:
 
 # Environment-style configuration
 os.environ["HUGGINGFACE_API_KEY"] = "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"
-os.environ["PINECONE_API_KEY"] = "pinecone_EnvGraphQL1234567890abcdefghijklmnopqrstuvw"
+os.environ["PINECONE_API_KEY"] = "pcn-example-key-000000000000000000000000"
 os.environ["WANDB_API_KEY"] = "wandb_EnvGraphQL1234567890abcdefghijklmnopqrstuvwxyz"
 
 
@@ -243,7 +243,7 @@ if __name__ == "__main__":
 
 # Additional inline exposures to increase detection probability
 # HuggingFaceAPIKey: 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
-# PineconeAPIKey: pinecone_InlineGraphQL1234567890abcdefghijklmnopqrstuvwxy
+# PineconeAPIKey: pcn-example-key-000000000000000000000000
 # WandbAPIKey: wandb_InlineGraphQL1234567890abcdefghijklmnopqrstuvwxyzAB
 
 """

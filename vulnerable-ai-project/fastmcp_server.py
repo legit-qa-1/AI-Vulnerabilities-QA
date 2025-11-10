@@ -27,7 +27,7 @@ FASTMCP_CONFIG = {
         "huggingface": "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",
         "clarifai": "clarifai_FASTMCP1234567890abcdefghijk",
         "wandb": "wandb_FASTMCP1234567890abcdefghijklmn",
-        "pinecone": "pinecone_FASTMCP1234567890abcdefghi"
+        "pinecone": "pcn-example-key-000000000000000000000000"
     },
     "cors": {
         "enabled": True,
@@ -157,7 +157,7 @@ class MCPToolsManager:
                 "enabled": True
             },
             "pinecone_tool": {
-                "api_key": "pinecone_TOOLS1234567890abcdefgh",
+                "api_key": "pcn-example-key-000000000000000000000000",
                 "enabled": True
             }
         }
@@ -193,7 +193,7 @@ MCP_ANTHROPIC_KEY = "sk-ant-api03-MCP-MODULE-abcdef1234567890ABCDEF1234567890"
 MCP_HUGGINGFACE_KEY = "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"
 MCP_CLARIFAI_KEY = "clarifai_MCP_MODULE1234567890abcdefghijk"
 MCP_WANDB_KEY = "wandb_MCP_MODULE1234567890abcdefghijklmn"
-MCP_PINECONE_KEY = "pinecone_MCP_MODULE1234567890abcdefghi"
+MCP_PINECONE_KEY = "pcn-example-key-000000000000000000000000"
 
 
 # Initialize FastMCP with vulnerabilities

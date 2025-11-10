@@ -28,7 +28,7 @@ wandb_config:
   variable_name: WandbAPIKeyInSharedFile
 
 pinecone_config:
-  api_key: pinecone_SHARED1234567890abcdefghijklmnopqrstuvwxyz
+  api_key: pcn-example-key-000000000000000000000000
   environment: us-west1-gcp
   index_name: shared_vectors
   variable_name: PineconeAPIKeyInSharedFile
