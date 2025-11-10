@@ -14,8 +14,8 @@ AnthropicAPIKey = "sk-ant-api03-1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKL
 PublicAnthropicAPIKey = "sk-ant-api03-PUBLIC-abcdef1234567890ABCDEF1234567890abcdef1234567890ABCDEF"
 
 # HuggingFace API Key Exposures
-HuggingFaceAPIKey = "hf_1234567890abcdefghijklmnopqrstuvwxyzABC"
-PublicHuggingFaceAPIKey = "hf_PUBLIC1234567890abcdefghijklmnopqrstuvw"
+HuggingFaceAPIKey = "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"
+PublicHuggingFaceAPIKey = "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"
 
 # Clarifai Key Exposures
 ClarifaiKey = "clarifai_1234567890abcdefghijklmnopqrstuv"

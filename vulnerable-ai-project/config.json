@@ -17,7 +17,7 @@
       "max_tokens": 4096
     },
     "huggingface": {
-      "api_token": "hf_CONFIG1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLM",
+      "api_token": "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",
       "cache_dir": "/tmp/huggingface"
     },
     "clarifai": {

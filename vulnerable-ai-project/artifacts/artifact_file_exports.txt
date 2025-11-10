@@ -18,7 +18,7 @@ Status: Active
 === HuggingFace Artifact Export ===
 Generated: 2025-01-15
 Export Type: Model Access Artifact File
-API Token: hf_ARTIFACTFILE1234567890abcdefghijklmnopqrstuvwxyzABCDE
+API Token: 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
 Variable: HuggingFaceAPIKeyInArtifactFile
 Status: Active
 

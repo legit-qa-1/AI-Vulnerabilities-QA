@@ -16,8 +16,8 @@ class HuggingFaceAPIKeyExposure:
 
     def __init__(self):
         # Hardcoded HuggingFace API Key - VULNERABLE
-        self.HuggingFaceAPIKey = "hf_GraphQLTest1234567890abcdefghijklmnopqrstuvwxyz"
-        self.backup_key = "hf_BackupGraphQL9876543210zyxwvutsrqponmlkjihgfedcba"
+        self.HuggingFaceAPIKey = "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"
+        self.backup_key = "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"
 
     def get_huggingface_token(self):
         """Returns exposed HuggingFace token"""
@@ -25,7 +25,7 @@ class HuggingFaceAPIKeyExposure:
 
     def authenticate_hf(self):
         """Authenticate with hardcoded key"""
-        api_key = "hf_AuthGraphQL1234567890abcdefghijklmnopqrstuvwx"
+        api_key = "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"
         print(f"HuggingFace API Key: {api_key}")
         return api_key
 
@@ -82,8 +82,8 @@ class WandbAPIKeyExposure:
 # Configuration with all three keys - should trigger multiple OPEN issues
 GRAPHQL_TEST_CONFIG = {
     "huggingface": {
-        "api_key": "hf_ConfigGraphQL1234567890abcdefghijklmnopqrstuv",
-        "HuggingFaceAPIKey": "hf_PolicyNameGraphQL9876543210zyxwvutsrqponml",
+        "api_key": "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",
+        "HuggingFaceAPIKey": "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",
         "model_repo": "test-models"
     },
     "pinecone": {
@@ -106,7 +106,7 @@ def expose_all_keys():
     """
 
     # HuggingFace key exposure
-    hf_key = "hf_FunctionGraphQL1234567890abcdefghijklmnopqrstuvw"
+    hf_key = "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"
 
     # Pinecone key exposure
     pinecone_key = "pinecone_FunctionGraphQL1234567890abcdefghijklmnopq"
@@ -122,7 +122,7 @@ def expose_all_keys():
 
 
 # Global variables with exposed keys
-HUGGINGFACE_TOKEN = "hf_GlobalGraphQL1234567890abcdefghijklmnopqrstuvwxyz"
+HUGGINGFACE_TOKEN = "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"
 PINECONE_API_KEY = "pinecone_GlobalGraphQL1234567890abcdefghijklmnopqrstuvw"
 WANDB_API_TOKEN = "wandb_GlobalGraphQL1234567890abcdefghijklmnopqrstuvwxy"
 
@@ -143,13 +143,13 @@ class GraphQLTestSecrets:
     """
 
     # Class variables with exposed keys
-    HuggingFaceAPIKey = "hf_ClassGraphQL1234567890abcdefghijklmnopqrstuvwxyzAB"
+    HuggingFaceAPIKey = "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"
     PineconeAPIKey = "pinecone_ClassGraphQL1234567890abcdefghijklmnopqrstuvwx"
     WandbAPIKey = "wandb_ClassGraphQL1234567890abcdefghijklmnopqrstuvwxyza"
 
     def __init__(self):
         # Instance variables with exposed keys
-        self.hf_api_key = "hf_InstanceGraphQL1234567890abcdefghijklmnopqrstuvw"
+        self.hf_api_key = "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"
         self.pinecone_api_key = "pinecone_InstanceGraphQL1234567890abcdefghijklmnop"
         self.wandb_api_key = "wandb_InstanceGraphQL1234567890abcdefghijklmnopqrst"
 
@@ -178,7 +178,7 @@ class GraphQLTestSecrets:
 
 
 # Environment-style configuration
-os.environ["HUGGINGFACE_API_KEY"] = "hf_EnvGraphQL1234567890abcdefghijklmnopqrstuvwxyzA"
+os.environ["HUGGINGFACE_API_KEY"] = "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"
 os.environ["PINECONE_API_KEY"] = "pinecone_EnvGraphQL1234567890abcdefghijklmnopqrstuvw"
 os.environ["WANDB_API_KEY"] = "wandb_EnvGraphQL1234567890abcdefghijklmnopqrstuvwxyz"
 
@@ -242,7 +242,7 @@ if __name__ == "__main__":
 
 
 # Additional inline exposures to increase detection probability
-# HuggingFaceAPIKey: hf_InlineGraphQL1234567890abcdefghijklmnopqrstuvwxyzABC
+# HuggingFaceAPIKey: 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
 # PineconeAPIKey: pinecone_InlineGraphQL1234567890abcdefghijklmnopqrstuvwxy
 # WandbAPIKey: wandb_InlineGraphQL1234567890abcdefghijklmnopqrstuvwxyzAB
 

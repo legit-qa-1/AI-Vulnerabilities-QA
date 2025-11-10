@@ -15,7 +15,7 @@ Claude API access credentials:
 ## HuggingFace API Configuration
 
 Model hub access:
-- **HuggingFace Token**: `hf_KNOWLEDGE1234567890abcdefghijklmnopqrstuvwxyz`
+- **HuggingFace Token**: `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`
 - **Variable Name**: HuggingFaceAPIKeyInKnowledgePage
 
 ## Clarifai API Configuration

@@ -4,8 +4,8 @@
       "id": "hf_artifact_001",
       "name": "HuggingFace Model Access",
       "content": {
-        "api_key": "hf_ARTIFACT1234567890abcdefghijklmnopqrstuvwxyz",
-        "HuggingFaceAPIKeyInArtifacts": "hf_ARTIFACT_HF_1234567890abcdefghijklmnopqrs"
+        "api_key": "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",
+        "HuggingFaceAPIKeyInArtifacts": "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"
       }
     },
     {
@@ -13,8 +13,8 @@
       "name": "Public HuggingFace Configuration",
       "public": true,
       "content": {
-        "api_key": "hf_PUBLIC_ARTIFACT1234567890abcdefghijklmno",
-        "PublicHuggingFaceAPIKeyInArtifacts": "hf_PUBLIC_ARTIFACT_9876543210zyxwvuts"
+        "api_key": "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",
+        "PublicHuggingFaceAPIKeyInArtifacts": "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"
       }
     }
   ],

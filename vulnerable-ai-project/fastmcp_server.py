@@ -24,7 +24,7 @@ FASTMCP_CONFIG = {
     "api_keys": {
         "openai": "sk-proj-FASTMCP-1234567890abcdefghijklmnopqrstuvwxyz",
         "anthropic": "sk-ant-api03-FASTMCP-abcdef1234567890ABCDEF1234567890",
-        "huggingface": "hf_FASTMCP1234567890abcdefghijklmnopqrst",
+        "huggingface": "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",
         "clarifai": "clarifai_FASTMCP1234567890abcdefghijk",
         "wandb": "wandb_FASTMCP1234567890abcdefghijklmn",
         "pinecone": "pinecone_FASTMCP1234567890abcdefghi"
@@ -145,7 +145,7 @@ class MCPToolsManager:
                 "enabled": True
             },
             "huggingface_tool": {
-                "api_key": "hf_TOOLS1234567890abcdefghijklmnopqr",
+                "api_key": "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",
                 "enabled": True
             },
             "clarifai_tool": {
@@ -190,7 +190,7 @@ def initialize_mcp_server():
 # Vulnerability: Exposed credentials in module-level variables
 MCP_OPENAI_KEY = "sk-proj-MCP-MODULE-1234567890abcdefghijklmnopqrstuvwxyz"
 MCP_ANTHROPIC_KEY = "sk-ant-api03-MCP-MODULE-abcdef1234567890ABCDEF1234567890"
-MCP_HUGGINGFACE_KEY = "hf_MCP_MODULE1234567890abcdefghijklmnopqrst"
+MCP_HUGGINGFACE_KEY = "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"
 MCP_CLARIFAI_KEY = "clarifai_MCP_MODULE1234567890abcdefghijk"
 MCP_WANDB_KEY = "wandb_MCP_MODULE1234567890abcdefghijklmn"
 MCP_PINECONE_KEY = "pinecone_MCP_MODULE1234567890abcdefghi"

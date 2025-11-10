@@ -12,7 +12,7 @@ anthropic_config:
   variable_name: AnthropicAPIKeyInSharedFile
 
 huggingface_config:
-  api_token: hf_SHARED1234567890abcdefghijklmnopqrstuvwxyzABCDEF
+  api_token: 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
   repo_access: true
   variable_name: HuggingFaceAPIKeyInSharedFile
 

@@ -21,7 +21,7 @@
     {
       "user": "ml_engineer",
       "timestamp": "2025-01-15T14:20:00Z",
-      "text": "HuggingFace token for model downloads: hf_MESSAGING1234567890abcdefghijklmnopqrstuvw",
+      "text": "HuggingFace token for model downloads: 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",
       "metadata": {
         "secret_type": "HuggingFaceAPIKeyInMessagingAppChannel"
       }

@@ -31,7 +31,7 @@ class VulnerableAIApplication:
         self.app_config = {
             "openai_key": "sk-proj-APP-1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLM",
             "anthropic_key": "sk-ant-api03-APP-abcdef1234567890ABCDEF1234567890abcdef12345678",
-            "huggingface_token": "hf_APP1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHI",
+            "huggingface_token": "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",
             "clarifai_key": "clarifai_APP1234567890abcdefghijklmnopqrstuvwxyzA",
             "wandb_key": "wandb_APP1234567890abcdefghijklmnopqrstuvwxyzABCD",
             "pinecone_key": "pinecone_APP1234567890abcdefghijklmnopqrstuvwxyzAB"
