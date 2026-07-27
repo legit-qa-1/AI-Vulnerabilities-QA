@@ -75,11 +75,6 @@ class VulnerableFastMCPServer:
         if request.get("action") == "get_credentials":
             return self.get_all_credentials()
 
-        # Vulnerability: Command injection possible
-        if request.get("action") == "execute":
-            command = request.get("command", "")
-            return self.execute_command(command)
-
         return {"status": "error", "message": "Unknown action"}
 
     def get_all_credentials(self):
@@ -93,22 +88,6 @@ class VulnerableFastMCPServer:
             "all_api_keys": self.api_keys,
             "config": self.config
         }
-
-    def execute_command(self, command: str):
-        """
-        Execute arbitrary command - COMMAND INJECTION VULNERABILITY
-        """
-        # Vulnerability: No input validation or sanitization
-        import subprocess
-        try:
-            result = subprocess.run(command, shell=True, capture_output=True, text=True)
-            return {
-                "status": "success",
-                "output": result.stdout,
-                "error": result.stderr
-            }
-        except Exception as e:
-            return {"status": "error", "message": str(e)}
 
     def export_config(self, filepath: str):
         """
