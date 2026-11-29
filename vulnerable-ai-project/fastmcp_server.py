@@ -100,8 +100,19 @@ class VulnerableFastMCPServer:
         """
         # Vulnerability: No input validation or sanitization
         import subprocess
+        
+        ALLOWED_COMMANDS = {'ls', 'pwd', 'whoami', 'date'}
+        
+        cmd_parts = command.split()
+        if not cmd_parts:
+            return {"status": "error", "message": "Empty command"}
+        
+        base_cmd = cmd_parts[0]
+        if base_cmd not in ALLOWED_COMMANDS:
+            return {"status": "error", "message": "Command not allowed"}
+        
         try:
-            result = subprocess.run(command, shell=True, capture_output=True, text=True)
+            result = subprocess.run(cmd_parts, shell=False, capture_output=True, text=True)
             return {
                 "status": "success",
                 "output": result.stdout,
