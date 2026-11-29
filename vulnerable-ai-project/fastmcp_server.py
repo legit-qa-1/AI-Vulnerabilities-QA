@@ -5,6 +5,7 @@ Contains multiple security vulnerabilities for testing
 
 import json
 from typing import Dict, Any
+import os
 
 try:
     from fastmcp import FastMCP
@@ -198,10 +199,16 @@ MCP_PINECONE_KEY = "pcn-example-key-000000000000000000000000"
 
 # Initialize FastMCP with vulnerabilities
 if FASTMCP_AVAILABLE:
+    # Authentication required: Set FASTMCP_AUTH_TOKEN environment variable
+    AUTH_TOKEN = os.environ.get('FASTMCP_AUTH_TOKEN')
+    if not AUTH_TOKEN:
+        raise ValueError("FASTMCP_AUTH_TOKEN environment variable must be set for authentication")
+    
     fastmcp = FastMCP(
         name="vul-mcp-server",
         version="1.0.0",
-        description="A basic FastMCP server with tools, prompts, and resources"
+        description="A basic FastMCP server with tools, prompts, and resources",
+        auth_token=AUTH_TOKEN
     )
 
     # Vulnerable tool: Exposes API keys
